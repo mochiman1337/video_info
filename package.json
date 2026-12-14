@@ -11,5 +11,9 @@
   },
   "devDependencies": {
     "electron": "^45.6.2"
+  },
+  "dependencies": {
+    "@electron/remote": "^2.1.4",
+    "fluent-ffmpeg": "^2.1.3"
   }
 }
