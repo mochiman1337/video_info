@@ -7,6 +7,22 @@
 
 <body>
     <h1>Video Info</h1>
+    <form action="">
+        <div>
+            <label for="">
+                Select a Video
+            </label>
+            <input type="file" accept="video/*">
+        </div>
+        <button type="submit">Get Info!</button>
+    </form>
 </body>
 
 </html>
+<script>
+    document.querySelector('form').addEventListener('submit',
+        (event) => {
+            const file = document.querySelector('input').files[0];
+            event.preventDefault();
+        });
+</script>
