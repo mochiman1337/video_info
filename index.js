@@ -4,8 +4,8 @@ const { app, BrowserWindow } = electron;
 
 app.on('ready', function () {
     console.log("App is now ready");
-    new BrowserWindow({
-
-    });
+    //new BrowserWindow({});
+    const mainWindow = new BrowserWindow({});
+    mainWindow.loadURL(`file://${__dirname}/index.html`);
 });
 
